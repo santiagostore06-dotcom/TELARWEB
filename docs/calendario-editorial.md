@@ -19,13 +19,13 @@ Marca con [x] lo publicado. Cada tema exige investigación nueva con fuentes act
 - [x] Privacidad al usar IA en el trabajo: qué datos no compartir y una política mínima para tu equipo (2026-11-14, pendiente pilar 2)
 - [x] Datos estructurados para blogs: Article, FAQPage y qué sí muestra Google (2026-11-16, pendiente pilar 1)
 - [x] Cómo evitar que un chatbot de atención invente respuestas: base de conocimiento, límites y escalamiento (2026-11-18, lote ampliado pilar 2)
+- [x] ¿Sirven las respuestas de 40 a 60 palabras para que la IA te cite? (2026-12-02, lote ampliado pilar 1; la evidencia no respalda una cifra fija)
 
 ## Lote ampliado (añadido 2026-11-17)
 
 Cada tema parte de un problema concreto. "Fuente a abrir" es donde se verifica antes de escribir; no son datos. Si la fuente no se puede abrir, la cifra no se publica (regla 1 y 8). Estructura sugerida: respuesta primero, tabla con criterios explícitos, "para quién sirve", "limitaciones", "alternativas" y fecha de actualización cuando haya precios o normas. Los artículos de Zapier, Ahrefs, HubSpot y Semrush inspiran solo el formato; no se copia texto ni cifras.
 
 Pilar 1, GEO y búsqueda con IA
-- [ ] Cómo escribir una respuesta de 40 a 60 palabras al inicio de cada sección para que un asistente la pueda citar. Ángulo: probar el formato en artículos propios y medirlo con data/geo-queries.csv; sin prometer resultados. Fuente a abrir: documentación de Google Search Central sobre funciones de IA y contenido útil.
 - [ ] Qué rastreadores de IA existen y cómo permitirlos o bloquearlos en robots.txt, con tabla por rastreador. Ángulo: tabla con nombre, empresa y para qué sirve, y límites de lo que robots.txt controla. Fuente a abrir: documentación oficial de rastreadores de OpenAI, Anthropic, Perplexity y Google; actualizar la fecha.
 - [ ] Cómo verificar y enviar un sitio nuevo a Search Console y Bing Webmaster Tools, paso a paso, con el caso de un dominio propio recién conectado. Ángulo: caso real de Telar (dominio con redirección 308, propiedad de dominio por TXT en DNS). Fuente a abrir: ayuda oficial de Search Console y de Bing Webmaster.
 
